@@ -1,13 +1,17 @@
 # Nguyen Duy Dung
 
-I build LLM applications and applied ML systems, from tool-calling agents to data pipelines and evaluation.
+I build LLM applications and applied ML systems, with a focus on tool calling,
+verifiable decisions, data quality and reproducible evaluation.
 
-| Selected project | What it does |
+**Focus:** LLM applications · Agents · Python · FastAPI · PyTorch
+
+| Selected project | Engineering focus |
 | --- | --- |
-| **SmartCharging** · Team project | Vietnamese EV charging assistant. LangGraph handles tool calls, and a solver verifies offers before booking. |
-| **Apartment Price AVM** · Personal project | Estimates apartment asking prices from listing and geospatial data, with model evaluation grouped by property. |
-| **RL-ALNS Routing** · Research project | Compares random, adaptive and Q-learning operator selection for a marine debris collection benchmark. |
-| [**DTI**](https://github.com/nddung3811/dti) · Research project | PyTorch graph teacher and student for drug–target prediction, with a reproducible evaluation pipeline. |
-| [**UAV–MCV Routing**](https://github.com/nddung3811/UAV_MCV) · Research project | Python implementation of a multi-objective routing and charging experiment. |
+| [**SmartCharging**](https://github.com/nddung3811/smartcharging) · Team project | Vietnamese EV charging assistant with LangGraph tool calling, solver-verified offers and revalidation before booking. Includes a free, synthetic offline demo. |
+| [**Apartment Price AVM**](https://github.com/nddung3811/hanoi-apartment-avm) · Personal project | Listing ingestion, source audits, geospatial features and leakage-aware apartment asking-price evaluation. |
+| [**DTI**](https://github.com/nddung3811/dti) · Research project | PyTorch graph teacher/student prediction, uncertainty gating and a fixed-split comparison using matched Monte Carlo draws. |
+| [**RL-ALNS Routing**](https://github.com/nddung3811/rl-alns) · Research project | Random, adaptive and Q-learning-assisted operator selection on a reproducible synthetic marine-debris benchmark. |
+| [**UAV–MCV Routing**](https://github.com/nddung3811/UAV_MCV) · Research project | Constrained multi-objective charging schedules with explicit model assumptions and replayable feasible solutions. |
 
-**Focus** · LLM tool calling, evaluation, applied ML, Python
+Project READMEs include architecture, quick-start commands, test scope and
+evaluation limitations. Research results are reported with their own protocols.
